@@ -1,0 +1,17 @@
+.body{
+    background-color:aqua;
+}
+.header_container{
+    display: flex;
+    background-color: rgb(3, 3, 3);
+    padding: 20px;
+    border-radius: 8px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    
+}
+.col-50{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
